@@ -1,0 +1,7 @@
+# Backend (Spring Boot)
+SpringEcom/target/
+*.log
+
+# Frontend (React)
+ecom-frontend-5-main/node_modules/
+ecom-frontend-5-main/build/
